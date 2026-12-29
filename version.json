@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "4.8",
-  "apk": "TV-Internacional-32.apk",
-  "sha256": "1f6544207278c0acf2f0036a27ab0b4fe014534573c4442a273b72294d6c460b",
-  "tamano": 3923524,
-  "novedades": "Las actualizaciones aguantan mejor los cortes de internet. Teclado nuevo en YouTube con sugerencias, y los videos siguen donde los dejaste."
+  "versionCode": 33,
+  "versionName": "4.9",
+  "apk": "TV-Internacional-33.apk",
+  "sha256": "1ffa91837426da060c916b31e6e824d70e6806976be19bc66856a7e8055986a0",
+  "tamano": 3924700,
+  "novedades": "Teclado más chico en el buscador de YouTube y barrita roja con el progreso de cada video."
 }
