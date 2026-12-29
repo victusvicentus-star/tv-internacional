@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "4.7",
-  "apk": "TV-Internacional-31.apk",
-  "sha256": "f110db0f49495097d620de17f840044ac37eb6b0376e9684b4e287ef8ccc4b4d",
+  "versionCode": 32,
+  "versionName": "4.8",
+  "apk": "TV-Internacional-32.apk",
+  "sha256": "1f6544207278c0acf2f0036a27ab0b4fe014534573c4442a273b72294d6c460b",
   "tamano": 3923524,
-  "novedades": "Teclado nuevo en el buscador de YouTube, con sugerencias que se eligen con el control. Los videos siguen donde los dejaste."
+  "novedades": "Las actualizaciones aguantan mejor los cortes de internet. Teclado nuevo en YouTube con sugerencias, y los videos siguen donde los dejaste."
 }
